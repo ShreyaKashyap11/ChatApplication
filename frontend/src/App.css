@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece5dd;
+}
+
+/* LOGIN SCREEN */
+.login-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #075e54;
+}
+
+.login-container h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.login-container input {
+  padding: 10px;
+  width: 200px;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.login-container button {
+  padding: 10px 20px;
+  background: white;
+  color: #075e54;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* CHAT APP */
+.app {
+  width: 400px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  background: #075e54;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px 10px 0 0;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  margin-bottom: 10px;
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+.sender {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 2px;
+}
+
+.text {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* MY MESSAGE */
+.my-message {
+  align-self: flex-end;
+}
+
+.my-message .text {
+  background: #dcf8c6;
+}
+
+/* OTHER MESSAGE */
+.other-message {
+  align-self: flex-start;
+}
+
+.other-message .text {
+  background: #ffffff;
+  border: 1px solid #ddd;
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.input-box button {
+  padding: 10px 15px;
+  background: #075e54;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  background: #0b7d6e;
+}
